@@ -1,0 +1,6 @@
+{
+  "name": "SkillRadar",
+  "description": "SkillRadar is a career clarity tool for Indian college students to find their ideal job role through AI-powered resume analysis, skill gap tracking, and personalized career roadmaps.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
